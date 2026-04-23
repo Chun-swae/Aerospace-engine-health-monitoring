@@ -1,0 +1,9 @@
+N-CMAPSS_DS01-005.h5
+*.h5
+*.keras
+*.pkl
+*.pdf
+*.docx
+__pycache__/
+.ipynb_checkpoints/
+document.xml
